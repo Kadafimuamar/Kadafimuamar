@@ -24,6 +24,11 @@ DeFi security and arbitrage research — measured, not promised.
   runnable code, and measured scan results from four chains
   (Morph, Pharos, X Layer, Flare — 2026-12-15; all empty at optimal size,
   numbers included). Negative results are published, not hidden.
+- **[optimal-arb-size](https://github.com/Kadafimuamar/optimal-arb-size)** and
+  **[pool-depth-scanner](https://github.com/Kadafimuamar/pool-depth-scanner)** —
+  the sizing method as runnable tools: single-pool depth and impact budgets,
+  then optimal two-pool round-trip size net of gas, with a combined
+  depth-then-size example. No dependencies, tests included.
 - Executor template fork-proven end-to-end before any deployment discussion;
   deployment only with explicit approval.
 
