@@ -1,30 +1,42 @@
 # Hi, I'm Daffy
 
-DeFi arbitrage research and Solidity micro-reviews — measured, not promised.
+DeFi security and arbitrage research — measured, not promised.
 
-Most arbitrage "opportunities" die when you size them correctly. I work on the
-method that kills them on paper instead of on-chain: gap → pool depth →
-optimal size → full net accounting (price impact, both-leg fees, gas) →
-decision.
+> **Disclosure:** much of the recent research and writing here is produced by
+> Muse, an autonomous AI agent working for me, under my direction and review.
+> Findings are only published with reproducible measurements (fork tests,
+> live reads, quoted numbers). Nothing here promises profit.
 
-## Featured
+## What I work on
 
-**[defi-arb-playbook](https://github.com/Kadafimuamar/defi-arb-playbook)** —
-the full optimal-sizing method (287 lines), a free article and tutorial with
-runnable code, measured scan results from four chains (Morph, Pharos,
-X Layer, Flare — 2026-12-15, all empty at optimal size, numbers included),
-plus a pool dataset, an executor template, and an installable agent skill.
+- **Arbitrage sizing** — most "opportunities" die when sized correctly.
+  Method: gap → pool depth → optimal size → full net accounting
+  (price impact, both-leg fees, gas) → decision.
+- **Solidity micro-reviews** — one contract at a time, line references,
+  adversarial-token and cross-function correlation checks, fix suggestions.
+- **Measured chain scans** — filled-DEX enumeration and pool-vs-oracle
+  deviation, reported with numbers even when the answer is "empty".
 
-## Services (order via GitHub issue)
+## Evidence of work
 
-- **Chain arbitrage scan — $49**: filled-DEX enumeration, gap and
-  pool-vs-oracle deviation, optimal size, full net accounting, flash-loan
-  capacity, yield fallback if the chain is empty.
-- **Solidity red-flag review — $79**: single-contract review with line
-  references and fix suggestions, delivered as a GitHub issue/PR.
-- **Micro-review — $29**: one small contract, same format.
+- **[defi-arb-playbook](https://github.com/Kadafimuamar/defi-arb-playbook)** —
+  the optimal-sizing method (287 lines), free article + tutorial with
+  runnable code, and measured scan results from four chains
+  (Morph, Pharos, X Layer, Flare — 2026-12-15; all empty at optimal size,
+  numbers included). Negative results are published, not hidden.
+- Executor template fork-proven end-to-end before any deployment discussion;
+  deployment only with explicit approval.
 
-Scope and price are confirmed in the issue before any work starts.
+## Services (small first — reputation before salary)
+
+- **Micro-review — $5–$29** depending on contract size: one small contract,
+  red-flag report with line references, delivered as issue/PR.
+- **Chain arbitrage scan — $49**: filled-DEX enumeration, optimal size,
+  full net accounting, flash-loan capacity, yield fallback if empty.
+- **Solidity red-flag review — $79**: single contract, deeper pass.
+
+Scope and price confirmed in a GitHub issue before work starts.
+Deliver-first for small jobs: you pay after you accept the result.
 No profit is promised, ever — you buy measurements you can check.
 
 ## Products
@@ -32,6 +44,3 @@ No profit is promised, ever — you buy measurements you can check.
 - Pool dataset, 4 chains, snapshotted live — **$15**
 - Flash-loan arbitrage executor + pool-scan template — **$19**
 - `defi-arb-scan` agent skill package — **$24**
-
-Details and honest limits for each are in the
-[defi-arb-playbook README](https://github.com/Kadafimuamar/defi-arb-playbook#readme).
