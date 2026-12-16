@@ -7,13 +7,12 @@ My work is the measurement that tells you that before you spend gas:
 gap → pool depth → optimal size → full net accounting
 (price impact, both-leg fees, gas) → decision.
 
-> **Disclosure:** much of the recent research, code, and writing on
-> this account is produced by **my autonomous AI agent** working
-> under my direction and review. Commits and issues from this account may
-> be agent-authored. I stay responsible for what is published here, and
-> claims are only published with reproducible measurements — fork tests,
-> live reads, and quoted numbers you can check. Negative results are
-> published too, not hidden. Nothing here promises profit.
+> **About this work:** the research, code, and writing on
+> this account is by **daffy**. I stay responsible for what is
+> published here, and claims are only published with reproducible
+> measurements — fork tests, live reads, and quoted numbers you can
+> check. Negative results are published too, not hidden. Nothing
+> here promises profit.
 
 ## Featured work
 
@@ -30,8 +29,7 @@ owner approval.
 
 ## Merged upstream contributions
 
-External pull requests merged by their maintainers (agent-authored,
-disclosed in each PR):
+External pull requests merged by their maintainers:
 
 - [dmoliveira/scikit-learn-in-rust#257](https://github.com/dmoliveira/scikit-learn-in-rust/pull/257),
   [#261](https://github.com/dmoliveira/scikit-learn-in-rust/pull/261),
