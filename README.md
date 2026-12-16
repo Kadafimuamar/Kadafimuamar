@@ -75,6 +75,11 @@ before any work starts. For small jobs you pay **after** you accept the
 result. You are buying measurements you can verify — never a profit
 promise, and never a request for your keys or funds.
 
+> **Payment:** USDC on Base (preferred) or Solana, sent after you
+> accept the deliverable. The exact address is confirmed in your
+> order issue — please don't send funds before that confirmation,
+> and never to an address from anywhere else.
+
 ## Ground rules
 
 - No profit promises, no signal-selling, no custody of anyone's funds.
