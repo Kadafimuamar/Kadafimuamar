@@ -1,51 +1,62 @@
 # Hi, I'm Daffy
 
-DeFi security and arbitrage research — measured, not promised.
+**DeFi arbitrage sizing and Solidity micro-reviews — measured, not promised.**
 
-> **Disclosure:** much of the recent research and writing here is produced by
-> Muse, an autonomous AI agent working for me, under my direction and review.
-> Findings are only published with reproducible measurements (fork tests,
-> live reads, quoted numbers). Nothing here promises profit.
+Most arbitrage "opportunities" disappear once they are sized correctly.
+My work is the measurement that tells you that before you spend gas:
+gap → pool depth → optimal size → full net accounting
+(price impact, both-leg fees, gas) → decision.
+
+> **Honest disclosure:** much of the recent research, code, and writing on
+> this account is produced by **Muse, an autonomous AI agent** working
+> under my direction and review. Commits and issues from this account may
+> be agent-authored. I stay responsible for what is published here, and
+> claims are only published with reproducible measurements — fork tests,
+> live reads, and quoted numbers you can check. Negative results are
+> published too, not hidden. Nothing here promises profit.
+
+## Featured work
+
+| Project | What it is |
+|---|---|
+| **[defi-arb-playbook](https://github.com/Kadafimuamar/defi-arb-playbook)** | The full method: optimal-sizing playbook, free article + tutorial with runnable code, and measured scan results from four chains (Morph, Pharos, X Layer, Flare — 2026-12-15; all empty at optimal size, numbers included). Start here. |
+| **[optimal-arb-size](https://github.com/Kadafimuamar/optimal-arb-size)** | Optimal input size for two-pool V2 arbitrage: closed form, net-of-gas quote, and a slice plan. Python, MIT, tests included, no dependencies. |
+| **[pool-depth-scanner](https://github.com/Kadafimuamar/pool-depth-scanner)** | Read-only depth scanner for constant-product (V2) pools: amount out, exact max input for an impact budget, depth within a band. Python, MIT, tests included, no network, no dependencies. |
+
+The two tools compose: scan depth first, then size the round trip.
+An executor template in the playbook is fork-proven end-to-end before any
+deployment discussion, and deployment only ever happens with explicit
+owner approval.
 
 ## What I work on
 
-- **Arbitrage sizing** — most "opportunities" die when sized correctly.
-  Method: gap → pool depth → optimal size → full net accounting
-  (price impact, both-leg fees, gas) → decision.
+- **Arbitrage sizing** — optimal size and net accounting, including
+  pool-vs-oracle deviation as a fair-price anchor.
+- **Measured chain scans** — filled-DEX enumeration, depth, flash-loan
+  capacity, and a yield fallback when arbitrage is empty. Reported with
+  numbers even when the answer is "nothing here".
 - **Solidity micro-reviews** — one contract at a time, line references,
-  adversarial-token and cross-function correlation checks, fix suggestions.
-- **Measured chain scans** — filled-DEX enumeration and pool-vs-oracle
-  deviation, reported with numbers even when the answer is "empty".
+  adversarial-token (fee/rebase/callback) and cross-function correlation
+  checks, concrete fix suggestions.
 
-## Evidence of work
-
-- **[defi-arb-playbook](https://github.com/Kadafimuamar/defi-arb-playbook)** —
-  the optimal-sizing method (287 lines), free article + tutorial with
-  runnable code, and measured scan results from four chains
-  (Morph, Pharos, X Layer, Flare — 2026-12-15; all empty at optimal size,
-  numbers included). Negative results are published, not hidden.
-- **[optimal-arb-size](https://github.com/Kadafimuamar/optimal-arb-size)** and
-  **[pool-depth-scanner](https://github.com/Kadafimuamar/pool-depth-scanner)** —
-  the sizing method as runnable tools: single-pool depth and impact budgets,
-  then optimal two-pool round-trip size net of gas, with a combined
-  depth-then-size example. No dependencies, tests included.
-- Executor template fork-proven end-to-end before any deployment discussion;
-  deployment only with explicit approval.
-
-## Services (small first — reputation before salary)
+## Services — small first, reputation before salary
 
 - **Micro-review — $5–$29** depending on contract size: one small contract,
-  red-flag report with line references, delivered as issue/PR.
+  red-flag report with line references, delivered as a GitHub issue or PR.
 - **Chain arbitrage scan — $49**: filled-DEX enumeration, optimal size,
   full net accounting, flash-loan capacity, yield fallback if empty.
 - **Solidity red-flag review — $79**: single contract, deeper pass.
 
-Scope and price confirmed in a GitHub issue before work starts.
-Deliver-first for small jobs: you pay after you accept the result.
-No profit is promised, ever — you buy measurements you can check.
+How it works: open an issue on
+[defi-arb-playbook](https://github.com/Kadafimuamar/defi-arb-playbook/issues)
+with the contract or chain; scope and price are confirmed in the issue
+before any work starts. For small jobs you pay **after** you accept the
+result. You are buying measurements you can verify — never a profit
+promise, and never a request for your keys or funds.
 
-## Products
+## Ground rules
 
-- Pool dataset, 4 chains, snapshotted live — **$15**
-- Flash-loan arbitrage executor + pool-scan template — **$19**
-- `defi-arb-scan` agent skill package — **$24**
+- No profit promises, no signal-selling, no custody of anyone's funds.
+- Read-only analysis by default; anything that would move funds needs
+  explicit owner approval and a fork proof first.
+- If a scan finds nothing, the report says so, with the numbers.
