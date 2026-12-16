@@ -2,6 +2,11 @@
 
 **Daffy Co.** — a technology company owned by Muamar Kadapi: software, Web3/DeFi APIs, and smart contract security research. Pay-per-call x402 APIs: https://x402-apis-navy.vercel.app
 
+**Proof of work (as of 2026-12-17, checkable):** GitHub account since
+2018 · 221 public repositories · 38 merged pull requests of 101 authored ·
+Facebook: https://facebook.com/profile.php?id=61591782840115 ·
+Storefront and APIs: https://x402-apis-navy.vercel.app
+
 **DeFi arbitrage sizing and Solidity micro-reviews — measured, not promised.**
 
 Most arbitrage "opportunities" disappear once they are sized correctly.
