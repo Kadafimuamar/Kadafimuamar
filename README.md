@@ -20,8 +20,8 @@ gap → pool depth → optimal size → full net accounting
 | Project | What it is |
 |---|---|
 | **[defi-arb-playbook](https://github.com/Kadafimuamar/defi-arb-playbook)** | The full method: optimal-sizing playbook, free article + tutorial with runnable code, and measured scan results from four chains (Morph, Pharos, X Layer, Flare — 2026-12-15; all empty at optimal size, numbers included). Start here. |
-| **[optimal-arb-size](https://github.com/Kadafimuamar/optimal-arb-size)** | Optimal input size for two-pool V2 arbitrage: closed form, net-of-gas quote, and a slice plan. Python, MIT, tests included, no dependencies. |
-| **[pool-depth-scanner](https://github.com/Kadafimuamar/pool-depth-scanner)** | Read-only depth scanner for constant-product (V2) pools: amount out, exact max input for an impact budget, depth within a band. Python, MIT, tests included, no network, no dependencies. |
+| **[optimal-arb-size](https://github.com/Kadafimuamar/optimal-arb-size)** | Optimal input size for two-pool V2 arbitrage: closed form, net-of-gas quote, and a slice plan. Python, MIT, **15/15 tests**, no dependencies. Non-finite inputs are rejected instead of returning a `nan` quote. |
+| **[pool-depth-scanner](https://github.com/Kadafimuamar/pool-depth-scanner)** | Read-only depth scanner for constant-product (V2) pools: amount out, exact-out inverse, slippage guards, exact max input for an impact budget, depth within a band. Python, MIT, **16/16 tests**, no network, no dependencies. |
 
 The two tools compose: scan depth first, then size the round trip.
 An executor template in the playbook is fork-proven end-to-end before any
@@ -41,11 +41,17 @@ owner approval.
 
 ## Services — small first, reputation before salary
 
-- **Micro-review — $5–$29** depending on contract size: one small contract,
-  red-flag report with line references, delivered as a GitHub issue or PR.
-- **Chain arbitrage scan — $49**: filled-DEX enumeration, optimal size,
-  full net accounting, flash-loan capacity, yield fallback if empty.
-- **Solidity red-flag review — $79**: single contract, deeper pass.
+**Deliver-first:** for every package below, the work is delivered first
+and you pay only after you accept the result. Prices are fixed before
+work starts; no profit is ever promised.
+
+| Package | Price | You receive |
+|---|---:|---|
+| **Pair sizing check** | **$9** | One token pair / two pools: depth scan, optimal input size, price impact, both-leg fees and gas, net result, and a slice plan — with the numbers, even if the answer is "not profitable". |
+| **Custom sizing integration** | **$29** | The two tools above adapted to your pools/chain: your reserves and fee tiers wired in, exact-out and slippage guards, runnable script plus tests. |
+| **Chain arbitrage scan** | **$49** | Filled-DEX enumeration on one chain, optimal size at real depth, full net accounting, flash-loan capacity, and a yield fallback if arbitrage is empty. |
+| **Micro-review** | **$5–$29** | One small Solidity contract: red-flag report with line references, delivered as a GitHub issue or PR. |
+| **Solidity red-flag review** | **$79** | Single contract, deeper pass: adversarial-token and cross-function correlation checks, concrete fix suggestions. |
 
 How it works: open an issue on
 [defi-arb-playbook](https://github.com/Kadafimuamar/defi-arb-playbook/issues)
