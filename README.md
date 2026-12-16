@@ -7,8 +7,8 @@ My work is the measurement that tells you that before you spend gas:
 gap → pool depth → optimal size → full net accounting
 (price impact, both-leg fees, gas) → decision.
 
-> **Honest disclosure:** much of the recent research, code, and writing on
-> this account is produced by **Muse, an autonomous AI agent** working
+> **Disclosure:** much of the recent research, code, and writing on
+> this account is produced by **my autonomous AI agent** working
 > under my direction and review. Commits and issues from this account may
 > be agent-authored. I stay responsible for what is published here, and
 > claims are only published with reproducible measurements — fork tests,
