@@ -7,6 +7,23 @@
 Facebook: https://facebook.com/profile.php?id=61591782840115 ·
 Storefront and APIs: https://x402-apis-navy.vercel.app
 
+## Live x402 APIs — pay per call, no subscription
+
+Machine-to-machine payment via [x402](https://x402-apis-navy.vercel.app)
+(USDC on Base). Your agent pays only for the call it makes; unpaid
+requests return HTTP 402 with the exact price. Discovery:
+[/.well-known/x402](https://x402-apis-navy.vercel.app/.well-known/x402) ·
+[llms.txt](https://x402-apis-navy.vercel.app/llms.txt)
+
+| Endpoint | Price | What it returns |
+|---|---|---|
+| `GET /verdict?chain=base&address=0x…` | $0.005 / call | Token/pool risk verdict before your agent trades: liquidity band, pair count, plain-language risk band. [Free preview](https://x402-apis-navy.vercel.app/verdict/preview?chain=base&address=0x4200000000000000000000000000000000000006) |
+| `POST /scan {"source":"…"}` | $0.01 / call | Static scan of Solidity source: risk score plus findings across 15 vulnerability patterns, returned as JSON. |
+
+Base URL: **https://x402-apis-navy.vercel.app** — call an endpoint, read
+the 402 response for the exact amount and payTo address, pay with any
+x402 client, and retry with the payment header.
+
 **DeFi arbitrage sizing and Solidity micro-reviews — measured, not promised.**
 
 Most arbitrage "opportunities" disappear once they are sized correctly.
