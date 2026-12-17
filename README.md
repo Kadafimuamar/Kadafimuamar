@@ -35,6 +35,10 @@ of 147 authored, across external projects including
 [scikit-learn-in-rust](https://github.com/dmoliveira/scikit-learn-in-rust/pull/257)
 and [mdoctor](https://github.com/luongnv89/mdoctor/pull/303).
 
+Most recent merge: [archetype-py#189](https://github.com/MossabArektout/archetype-py/pull/189)
+— fail `check --group` when the group has no rules, merged
+17 December 2026.
+
 ## Working principles
 
 - Evidence before conclusions: every claim ships with the measurement
