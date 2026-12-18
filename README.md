@@ -38,7 +38,7 @@ since 2018:
 | **[cube-js/cube](https://github.com/cube-js/cube/pull/14008)** | Fix Vue 3 QueryBuilder dropping the configured timezone from queries. |
 | **[awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator/pull/1742)** | Add `--json` output to `cao profile list` for machine-readable profile data. |
 | **[rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes/pull/3728)** | Reject non-finite `--days` values in cache handling instead of silently accepting them. |
-| **[eugenioenko/ttt](https://github.com/eugenioenko/ttt/pull/2129)** | Preserve literal tilde folder paths in saved workspaces. |
+| **[eugenioenko/ttt](https://github.com/eugenioenko/ttt/pull/2152)** | Kill the LSP server process when its connection drops, instead of leaving it running; also preserve literal tilde folder paths in saved workspaces ([#2129](https://github.com/eugenioenko/ttt/pull/2129)). |
 | **[Phenzic/shiplogue](https://github.com/Phenzic/shiplogue/pull/26)** | Fix standup grounding missing non-bullet `#number` references and revision resolving against the wrong working directory, with regression tests. |
 
 ## Working principles
