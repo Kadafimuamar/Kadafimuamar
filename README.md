@@ -1,6 +1,6 @@
-# Muamar Kadapi
+# Daffy
 
-**Founder, Daffy Co.** — Web3/DeFi APIs, smart contract security
+Smart contract security
 research, and measured on-chain analysis.
 
 I build and study systems where claims can be checked: fork tests,
