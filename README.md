@@ -28,16 +28,18 @@ back negative, I publish that too.
 | **[pool-depth-scanner](https://github.com/Kadafimuamar/pool-depth-scanner)** | Read-only depth analysis for constant-product pools: amount-out, exact-out inverse, and slippage guards. Python, MIT, 16/16 tests. |
 | **[x402 APIs](https://x402-apis-navy.vercel.app)** | Live pay-per-call endpoints for agents: token/pool risk verdicts and static Solidity source scanning. Discovery via [/.well-known/x402](https://x402-apis-navy.vercel.app/.well-known/x402) and [llms.txt](https://x402-apis-navy.vercel.app/llms.txt). |
 
-## Open source
+## Selected upstream contributions
 
-On GitHub since 2018. As of December 2026: **67 merged pull requests**
-of 147 authored, across external projects including
-[scikit-learn-in-rust](https://github.com/dmoliveira/scikit-learn-in-rust/pull/257)
-and [mdoctor](https://github.com/luongnv89/mdoctor/pull/303).
+Merged pull requests in established open-source projects, on GitHub
+since 2018:
 
-Most recent merge: [archetype-py#189](https://github.com/MossabArektout/archetype-py/pull/189)
-— fail `check --group` when the group has no rules, merged
-17 December 2026.
+| Project | Contribution |
+|---|---|
+| **[cube-js/cube](https://github.com/cube-js/cube/pull/14008)** | Fix Vue 3 QueryBuilder dropping the configured timezone from queries. |
+| **[awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator/pull/1742)** | Add `--json` output to `cao profile list` for machine-readable profile data. |
+| **[rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes/pull/3728)** | Reject non-finite `--days` values in cache handling instead of silently accepting them. |
+| **[eugenioenko/ttt](https://github.com/eugenioenko/ttt/pull/2129)** | Preserve literal tilde folder paths in saved workspaces. |
+| **[Phenzic/shiplogue](https://github.com/Phenzic/shiplogue/pull/26)** | Fix standup grounding missing non-bullet `#number` references and revision resolving against the wrong working directory, with regression tests. |
 
 ## Working principles
 
