@@ -52,7 +52,6 @@ since 2018:
 ## Contact
 
 - APIs and company: https://x402-apis-navy.vercel.app
-- Facebook: https://facebook.com/profile.php?id=61591782840115
 
 For collaboration inquiries, please open an issue on the relevant
 repository so scope and terms can be agreed in writing before work
